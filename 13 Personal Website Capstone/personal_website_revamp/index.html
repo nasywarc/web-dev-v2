@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Nasywa Azizah, a Computer Engineering Fresh Graduate who learning web development."
+    />
+    <meta name="theme-color" content="#05070a" />
+    <title>Nasywa Azizah | Portfolio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Nasywa Azizah home">
+          <span aria-hidden="true">&lt;</span>nasywa<span class="brand__accent"
+            >.dev</span
+          ><span aria-hidden="true">/&gt;</span>
+        </a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Open navigation"
+          data-menu-button
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav__menu" id="nav-menu" data-menu>
+          <a class="nav__link is-active" href="#home">Home</a>
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#skills">Skills</a>
+          <a class="nav__link" href="#journey">Journey</a>
+          <a class="nav__link" href="#projects">Projects</a>
+          <a class="button button--small" href="#contact">Let's talk</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="hero__grid container">
+          <div class="hero__content reveal">
+            <p class="eyebrow">
+              <span class="status-dot"></span> Open to learning &amp;
+              collaboration
+            </p>
+            <h1 id="hero-title">
+              Hi, I'm <span>Nasywa Azizah Zharifah.</span><br />I build for the
+              web.
+            </h1>
+            <p class="hero__lead" data-introduction></p>
+            <div class="hero__actions">
+              <a class="button" href="#projects"
+                >Explore my work <span aria-hidden="true">↘</span></a
+              >
+              <a class="text-link" href="#contact"
+                >Contact me <span aria-hidden="true">→</span></a
+              >
+            </div>
+            <ul
+              class="hero__stats"
+              aria-label="Quick facts"
+              data-quick-facts
+            ></ul>
+          </div>
+          <div
+            class="hero__visual reveal"
+            aria-label="Portrait of Nasywa Azizah"
+          >
+            <div class="portrait-frame">
+              <span class="portrait-frame__label">COMPUTER ENGINEERING</span>
+              <img
+                src="/assets/photo.png"
+                alt="Nasywa Azizah wearing a university jacket"
+              />
+            </div>
+            <div class="code-card" aria-hidden="true">
+              <span>currentlyLearning =</span>
+              <strong>["JavaScript", "Python"];</strong>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section"
+          >Scroll <span>↓</span></a
+        >
+      </section>
+
+      <section
+        class="section section--bordered"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="container about-grid">
+          <div class="section-heading reveal">
+            <p class="section-number">01 / ABOUT</p>
+            <h2 id="about-title">
+              Curious mind.<br /><span>Practical builder.</span>
+            </h2>
+          </div>
+          <div class="about-copy reveal">
+            <p class="about-copy__lead">
+              I am growing from strong web foundations toward more advanced
+              software development.
+            </p>
+            <div data-about-paragraphs></div>
+            <div class="availability">
+              <span class="status-dot"></span>
+              <div>
+                <strong>Current focus</strong>
+                <p>
+                  Strengthening JavaScript and Python fundamentals through
+                  courses and hands-on projects.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading section-heading--row reveal">
+            <div>
+              <p class="section-number">02 / TOOLKIT</p>
+              <h2 id="skills-title">
+                Skills I use to<br /><span>turn ideas into interfaces.</span>
+              </h2>
+            </div>
+            <p>
+              These skills reflect only the tools explicitly present in my
+              original portfolio and learning journey.
+            </p>
+          </div>
+          <div class="skills-grid" data-skills></div>
+        </div>
+      </section>
+
+      <section
+        class="section section--bordered"
+        id="journey"
+        aria-labelledby="journey-title"
+      >
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-number">03 / JOURNEY</p>
+            <h2 id="journey-title">
+              Education &amp;<br /><span>hands-on experience.</span>
+            </h2>
+          </div>
+          <div class="journey-layout">
+            <div>
+              <p class="column-label">EDUCATION</p>
+              <div class="timeline" data-education></div>
+            </div>
+            <div>
+              <p class="column-label">EXPERIENCE</p>
+              <div class="timeline" data-experience></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading section-heading--row reveal">
+            <div>
+              <p class="section-number">04 / SELECTED WORK</p>
+              <h2 id="projects-title">
+                Projects built while<br /><span>learning by doing.</span>
+              </h2>
+            </div>
+            <p>
+              Project information that was not available in the original site is
+              clearly marked for completion.
+            </p>
+          </div>
+          <div class="projects-grid" data-projects></div>
+          <a
+            class="text-link projects-more"
+            href="https://github.com/nasywarc"
+            target="_blank"
+            rel="noreferrer"
+            >View GitHub profile <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+
+      <section
+        class="section contact"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container contact__inner reveal">
+          <p class="section-number">05 / CONTACT</p>
+          <h2 id="contact-title">
+            Have an idea or<br />want to <span>connect?</span>
+          </h2>
+          <p>
+            I'm continuing to learn and would be happy to hear about a project,
+            collaboration, or thoughtful feedback.
+          </p>
+          <a class="button button--large" data-email-link
+            >Send me an email <span aria-hidden="true">↗</span></a
+          >
+          <div class="resume-slot" data-resume-slot></div>
+          <div class="contact__links" data-social-links></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>Designed &amp; developed by Nasywa Azizah.</p>
+        <p>
+          © <span data-current-year></span> · Built with HTML, CSS &amp;
+          JavaScript.
+        </p>
+      </div>
+      <div class="container attribution">
+        Architecture and section ideas inspired by
+        <a
+          href="https://github.com/soumyajit4419/Portfolio"
+          target="_blank"
+          rel="noreferrer"
+          >Soumyajit Behera's Portfolio</a
+        >; visual design and code are original to this project.
+      </div>
+    </footer>
+
+    <noscript
+      >This portfolio needs JavaScript enabled to render its data-driven
+      content.</noscript
+    >
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
