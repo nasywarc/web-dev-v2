@@ -1,0 +1,13 @@
+{
+  "name": "nasywa-portfolio-revamp",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/server.js . 5173",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/server.js dist 4173",
+    "lint": "node --check src/main.js && node --check src/data/portfolio-data.js && node --check scripts/build.js && node --check scripts/server.js && node scripts/check-content.js",
+    "test": "node --test"
+  }
+}
